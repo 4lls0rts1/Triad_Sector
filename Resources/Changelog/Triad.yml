@@ -6652,3 +6652,14 @@ Entries:
   id: 2774
   time: '2026-12-10T22:25:42.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/903
+- author: asterisksoda
+  changes:
+    - type: Tweak
+      message: >-
+        Starting an emote with an apostrophe now has the emote text follow
+        immediately after the character's name. For example, emoting "@'s eyes
+        widen" will now result in "[name]'s eyes widen." (Previously, it would
+        have resulted in "[name] 's eyes widen." with an excess space.)
+  id: 2775
+  time: '2026-12-10T22:26:57.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/899
