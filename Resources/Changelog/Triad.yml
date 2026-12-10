@@ -6688,3 +6688,12 @@ Entries:
   id: 2778
   time: '2026-12-10T22:46:30.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/909
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: >-
+        Medical Pods now produce a radar blip for ease of scavenging. No more
+        looking around aimlessly needed.
+  id: 2779
+  time: '2026-12-10T22:52:32.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/908
