@@ -6697,3 +6697,10 @@ Entries:
   id: 2779
   time: '2026-12-10T22:52:32.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/908
+- author: Malfaltto
+  changes:
+    - type: Remove
+      message: Removed Stamina drain on melee wideswings.
+  id: 2780
+  time: '2026-12-10T23:19:49.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/880
