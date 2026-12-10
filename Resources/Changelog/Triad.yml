@@ -6645,3 +6645,10 @@ Entries:
   id: 2773
   time: '2026-12-09T15:34:27.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/892
+- author: Lendg22
+  changes:
+    - type: Tweak
+      message: Fentanyl now properly makes you sleepy and fall unsconscious eventually.
+  id: 2774
+  time: '2026-12-10T22:25:42.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/903
