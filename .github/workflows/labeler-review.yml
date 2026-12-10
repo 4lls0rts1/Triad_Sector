@@ -25,4 +25,4 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.BOT_TOKEN }}
     - uses: actions-ecosystem/action-add-labels@v1
       with:
-        labels: "S: Approved"
+        labels: "Approved"
