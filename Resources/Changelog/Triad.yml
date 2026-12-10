@@ -6679,3 +6679,12 @@ Entries:
   id: 2777
   time: '2026-12-10T22:36:51.0000000+00:00'
   url: https://github.com/Triad-Sector-org/Triad_Sector/pull/882
+- author: Lendg22
+  changes:
+    - type: Fix
+      message: >-
+        Air alarm sprites now properly show if they are in Warning or Danger,
+        which were reversed, somehow?
+  id: 2778
+  time: '2026-12-10T22:46:30.0000000+00:00'
+  url: https://github.com/Triad-Sector-org/Triad_Sector/pull/909
