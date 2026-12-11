@@ -100,3 +100,61 @@
   - type: EyeCursorOffset
     maxOffset: 4
     pvsIncrease: 0.4
+
+- type: entity
+  name: SD MK-28 SOCOM (.45 ACP)
+  parent: [BaseWeaponPistol, BaseGunWieldable]
+  id: WeaponPistolMK28SOCOM
+  description: The Mark 28 Special Operations Command, A specialised match grade pistol featuring a laser aiming module and a suppressor, used for stealth operations, known to be unwieldly. Uses .45 ACP ammo.
+  components:
+  - type: Sprite
+    sprite: Resources/Textures/_Triad/Objects/Weapons/Guns/Pistol/socom.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: Resources/Textures/_Triad/Objects/Weapons/Guns/Pistol/socom_inhands_32x.rsi
+  - type: GunWieldBonus
+    minAngle: 0
+    maxAngle: 0
+    angleIncrease: 0.3
+    angleDecay: 1
+  - type: Gun
+    fireRate: 5
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: Resources/Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/suppressed.ogg
+  - type: Item
+    sprite: Resources/Textures/_Triad/Objects/Weapons/Guns/Pistol/socom_inhands_32x.rsi
+    size: Medium
+    shape:
+    - 0,0,2,0
+    - 0,3,0,2
+  - type: LaserPointer
+    targetedColor: "#0099ff"
+    defaultColor: "#0099ff"
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: Magazine45_ACPPistolFMJ
+        insertSound: /Audio/Weapons/Guns/MagIn/pistol_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - Magazine45_ACPPistolFMJ
+          - Magazine45_ACPPistolHighCapacityFMJ
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: Cartridge45_ACPFMJ
+        priority: 1
+        whitelist:
+          tags:
+          - Cartridge45_ACPFMJ
+  - type: StaticPrice
+    price: 750
